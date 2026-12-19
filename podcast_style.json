@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY INDONESIAN",
+ "language": "Indonesian",
+ "native_label": "BAHASA INDONESIA",
+ "level": "A2",
+ "speaking": "berbicara",
+ "listening": "mendengarkan",
+ "host1": "BUDI",
+ "host2": "SARI",
+ "site": "velocityindonesian.com",
+ "accent": [
+  255,
+  170,
+  190
+ ],
+ "accent2": [
+  225,
+  60,
+  90
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "id"
+}
